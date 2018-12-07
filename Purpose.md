@@ -1,0 +1,3 @@
+The main purpose of this fork is to have more documentation on the usage of this great piece of software. I am a user of one of the Continuous Glucose Meters and as many before me, was missing the necessary software to be able to read the measurements of my device on my personal computer, which happens to run linux, without the requirement of having to share my data with anyone but my doctor.
+
+I stumbled upon the code [glucometerutils](/Flameeyes/glucometerutils) from Diego Elio Pettenò, AKA [Flameeyes](/Flameeyes) and, after a couple of attempts, was finally able to dump all its measurements. I found the documentation a little lacking, so I decided to fork it, and add it myself... HTH
