@@ -7,7 +7,10 @@ I assume Python3 has already been installed. From the command line, run as root 
 `apt install python-hidapi python-construct`
 ## Find out which device. Adjust the permissions
 Your computer will create a dev file when your device is connected with a USB cable. In my case it was /dev/hidraw0. Run as root:
-`ls -l /dev/hidrar*
-crw------- 1 root root 241, 0 Dec... /dev/hidraw0`
+
+`ls -l /dev/hidrar*`
+
+`crw------- 1 root root 241, 0 Dec... /dev/hidraw0`
+
 If necessary, change the permissions:
 `chmod 666 /dev/hidraw0`
